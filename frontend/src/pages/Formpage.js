@@ -94,7 +94,8 @@ function Form() {
 
   const handleDelete = async (id) => {
     try {
-      await axios.delete(`http://localhost:5000/api/form/deletedata/${id}`);
+      await axios.delete(`${apiUrl}/deletedata/${id}`);
+
       fetchForms();
     } catch (error) {
       console.error("Error deleting form:", error);
